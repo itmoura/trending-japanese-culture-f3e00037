@@ -1,0 +1,18 @@
+{
+  "name": "trending-japanese-culture-f3e00037",
+  "version": "1.0.0",
+  "description": "App sobre Japanese Culture - \u001b[38;5;10m>\u001b[0m Aqui estão 3 ideias super criativas e inovadoras para um app Vue.js sobre......",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.0.0",
+    "vite": "^4.0.0"
+  }
+}
